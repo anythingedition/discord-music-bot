@@ -1,0 +1,41 @@
+{
+  "player": {
+    "skip":     "⏭️",
+    "prev":     "⏮️",
+    "pause":    "⏸️",
+    "resume":   "▶️",
+    "stop":     "⏹️",
+    "loop":     "🔁",
+    "controls": "🎛️"
+  },
+  "music": {
+    "queue":      "📋",
+    "lyrics":     "🎤",
+    "add":        "➕",
+    "search":     "🔍",
+    "nowplaying": "🎵"
+  },
+  "controls": {
+    "like":    "🤍",
+    "liked":   "❤️",
+    "volUp":   "🔊",
+    "volDown": "🔉",
+    "filter":  "🎚️"
+  },
+  "library": {
+    "saved":   "💾",
+    "history": "🕒"
+  },
+  "status": {
+    "playing": "▶️",
+    "paused":  "⏸️",
+    "stopped": "⏹️",
+    "loading": "⏳"
+  },
+  "bar": {
+    "filled":  "━",
+    "empty":   "─",
+    "thumb":   "⬤",
+    "default": "▬"
+  }
+}
